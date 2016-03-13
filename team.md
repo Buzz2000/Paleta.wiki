@@ -23,9 +23,10 @@ Paleta publisher Ltd.
 
 ## Team Values
 
-0. A
-0. B
-0. C
+1. Punctuality.
+2. Efficiency.
+3. Imagination.
+4. And a lot of fun...
 
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/Buzz2000/Paleta/PaletaGroup)
