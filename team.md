@@ -2,15 +2,15 @@
 
 ## Team Members
 <a href="https://github.com/tamimamo">
-<img src="https://avatars3.githubusercontent.com/u/1024025?v=3&s=400" alt="Linus Torvalds" width="100" height="100">
+<img src="" alt="Tamar Mamo" width="100" height="100">
 <a href="https://github.com/shirlleycohen">
-<img src="https://avatars0.githubusercontent.com/u/262641?v=3&s=400" alt="Douglas Crockford" width="100" height="100">
+<img src="" alt="Shirlley Cohen" width="100" height="100">
 <a href="https://github.com/Buzz2000">
-<img src="https://avatars1.githubusercontent.com/u/1615?v=3&s=400" alt="John Resig" width="100" height="100">
+<img src="" alt="Bat Zion Nissenboim" width="100" height="100">
 <a href="https://github.com/miryamamsa">
-<img src="https://avatars1.githubusercontent.com/u/70?v=3&s=400" alt="Scott Chacon" width="100" height="100">
+<img src="" alt="Miryam Amsellem" width="100" height="100">
 <a href="https://github.com/esterfi">
-<img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
+<img src="" alt="Esther Fisher" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
 We are 6 girls, although our age range is 23 =)
