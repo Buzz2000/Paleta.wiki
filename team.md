@@ -8,7 +8,7 @@
 <a href="https://github.com/Buzz2000">
 <img src="" alt="Bat Zion Nissenboim" width="100" height="100">
 <a href="https://github.com/miryamamsa">
-<img src="" alt="Miryam Amsellem" width="100" height="100">
+<img src="https://github.com/Buzz2000/Paleta/blob/master/ma.jpg" alt="Miryam Amsellem" width="100" height="100">
 <a href="https://github.com/esterfi">
 <img src="" alt="Esther Fisher" width="100" height="100"><sup>1</sup>
 
