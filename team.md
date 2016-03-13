@@ -2,15 +2,15 @@
 
 ## Team Members
 <a href="https://github.com/tamimamo">
-<img src="" alt="Tamar Mamo" width="100" height="150">
+<img src="" alt="Tamar Mamo" width="100" height="100">
 <a href="https://github.com/shirlleycohen">
 <img src="" alt="Shirlley Cohen" width="100" height="100">
 <a href="https://github.com/Buzz2000">
 <img src="" alt="Bat Zion Nissenboim" width="100" height="100">
 <a href="https://github.com/miryamamsa">
-<img src="" alt="Miryam Amsellem" width="100" height="150">
+<img src="" alt="Miryam Amsellem" width="100" height="100">
 <a href="https://github.com/esterfi">
-<img src="" alt="Esther Fisher" width="100" height="100"><sup>1</sup>
+<img src="" alt="Esther Fisher" width="100" height="100"><sup></sup>
 
 ## Team Diversity
 We are 6 girls, although our age range is 23 =)
