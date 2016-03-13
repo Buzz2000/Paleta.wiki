@@ -1,13 +1,19 @@
 # Project Inception / Planning Page
 
 ### Process
-We use a hybrid of waterfall and Scrum processes, but this is only because the course team forced us. In reallife we are [hackers](https://vimeo.com/110554082) who don't need all of that :-)
+We use a hybrid of waterfall and Scrum processes, we like the scrum way because it makes all the group work together and the waterfall is well organized.
 
 ### Initial Feature List
 
-0.
+1. Home.
+2. Cart.
+3. Online shop.
+4. Catalog.
+5. Contact Us.
 
 ### Initial Planning
+1. Functionality.
+2. Design.
 
 ### Risk Management
 
