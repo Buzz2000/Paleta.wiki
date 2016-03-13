@@ -13,9 +13,10 @@
 <img src="https://avatars2.githubusercontent.com/u/1305617?v=3&s=400" alt="Jessica Lord" width="100" height="100"><sup>1</sup>
 
 ## Team Diversity
-We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
+We are 6 girls, although our age range is 23 =)
 
 ## Client
+Paleta publisher Ltd.
 
 ### Other stakeholders in the project
 - Course team
@@ -27,9 +28,9 @@ We are 4 man and 1 woman, our age range is 28, Linus do not use Mac...
 0. C
 
 ## Team Communication
-We discuss development at our [gitter channel](https://gitter.im/jce-il/se-class/2016b)
+We discuss development at our [gitter channel](https://gitter.im/Buzz2000/Paleta/PaletaGroup)
 
-Please post suggestions and bug report as issues. You can also use the tag 'ourproject' at stackoverflow...
+
 
 
 <sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
