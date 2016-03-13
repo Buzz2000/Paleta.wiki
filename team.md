@@ -34,4 +34,3 @@ We discuss development at our [gitter channel](https://gitter.im/Buzz2000/Paleta
 
 
 
-<sup>1</sup> [followers:>=1000](https://github.com/search?o=desc&p=2&q=followers%3A%3E%3D1000&ref=searchresults&s=followers&type=Users)@github
