@@ -2,7 +2,7 @@
 
 ## Team Members
 <a href="https://github.com/tamimamo">
-<img src="https://github.com/Buzz2000/Paleta/blob/master/tm.jpg" alt="Tamar Mamo" width="100" height="100">
+<img src="https://github.com/Buzz2000/Paleta/blob/master/tm.jpg" alt="Tamar Mamo" width="100" height="150">
 <a href="https://github.com/shirlleycohen">
 <img src="" alt="Shirlley Cohen" width="100" height="100">
 <a href="https://github.com/Buzz2000">
