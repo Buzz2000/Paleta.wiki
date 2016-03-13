@@ -6,9 +6,9 @@
 <a href="https://github.com/shirlleycohen">
 <img src="" alt="Shirlley Cohen" width="100" height="100">
 <a href="https://github.com/Buzz2000">
-<img src="" alt="Bat Zion Nissenboim" width="100" height="200">
+<img src="" alt="Bat Zion Nissenboim" width="100" height="100">
 <a href="https://github.com/miryamamsa">
-<img src="https://github.com/Buzz2000/Paleta/blob/master/ma.jpg" alt="Miryam Amsellem" width="100" height="100">
+<img src="https://github.com/Buzz2000/Paleta/blob/master/ma.jpg" alt="Miryam Amsellem" width="100" height="200">
 <a href="https://github.com/esterfi">
 <img src="" alt="Esther Fisher" width="100" height="100"><sup>1</sup>
 
