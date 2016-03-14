@@ -11,6 +11,8 @@
 <img src="" alt="Miryam Amsellem" width="100" height="100">
 <a href="https://github.com/esterfi">
 <img src="" alt="Esther Fisher" width="100" height="100"><sup></sup>
+<a href="https://github.com/LeaBloy">
+<img src="" alt="Lea Bloy" width="100" height="100"><sup></sup>
 
 ## Team Diversity
 We are 6 girls, although our age range is 23 =)
