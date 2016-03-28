@@ -1,1 +1,1 @@
-Welcome to the seproject-team-template wiki!
+Welcome to Paleta web site environment!!!
