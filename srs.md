@@ -1,34 +1,10 @@
 # SRS - Software Requirements Specification
 
 ### SRS Document: 
-[link](http://jce-il.github.io/se-class/project/se-proj03-srs-template.docx)
+## SRS is a dcument of all the requierments of the client about the projet.
+# See the link to Paleta's SRS below...
 
-### Prototype & Risk Status 
+[SRS](https://github.com/Buzz2000/Paleta/files/182438/SRS.docx)
 
-## Introduction
-### Goal
-### Scope
-### Glossary
-### Overview
-
-## Use cases
-### Actor & Stakeholer Table
-
-### Main Use-case Diagram
-
-### UC1
-
-### UC2
-
-## User Stories
-
-## Other / Non-functioanl Requirements
-### Environmental Requirements
-### Hardware Requirements
-### Additional Requirements
-
-## User Interface Prototype
-
-## Requirements Table (optional)
 
 ## [[SRS-Review-Summary]]
