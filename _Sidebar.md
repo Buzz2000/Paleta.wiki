@@ -1,5 +1,6 @@
 * [Home](https://github.com/Buzz2000/Paleta/blob/master/README.md)
 * Software Document:
+    * [Inception](https://github.com/Buzz2000/Paleta/wiki/Project-Inception-and-Planning)
     * [SRS](https://github.com/Buzz2000/Paleta/wiki/SRS)
     * [SDS](https://github.com/Buzz2000/Paleta/wiki/sds)
 * Iteration:
