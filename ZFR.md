@@ -10,7 +10,7 @@ This document consist of a skeletal implementation of Paleta's website, user man
 * Iteration 3 - To be define.
 * Iteration 4 - To be define.
 
-<b> [Planning of Iteration 1 - MVP] (../wiki/MVP) <\b>
+### [Planning of Iteration 1 - MVP] (../wiki/MVP)
 
 *** Issues board ***
 
