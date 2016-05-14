@@ -13,6 +13,7 @@ This document consist of a skeletal implementation of Paleta's website, user man
 <b> [Planning of Iteration 1 - MVP] (../wiki/MVP) <\b>
 
 *** Issues board ***
+
 The issues board of the various iterations you can find [here.](https://huboard.com/Buzz2000/Paleta)
 
 Use cases of each iterations you can find [here.] (https://github.com/Buzz2000/Paleta/blob/master/use%20cases%20iterations.pdf)
