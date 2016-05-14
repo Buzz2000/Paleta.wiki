@@ -10,10 +10,12 @@ This document consist of a skeletal implementation of Paleta's website, user man
 * Iteration 3 - To be define.
 * Iteration 4 - To be define.
 
-##[Planning of Iteration 1 - MVP] (../wiki/MVP)
+****[Planning of Iteration 1 - MVP] (../wiki/MVP)
 
-###  Backlog: Issues & Board
-#### Issues
-Use cases in iterations you can find [here.] (https://github.com/Buzz2000/Paleta/blob/master/use%20cases%20iterations.pdf)
-#### Board
-The backlog products of the following iterations you can find [here.](https://huboard.com/Buzz2000/Paleta)
+****Issues board
+The issues board of the various iterations you can find [here.](https://huboard.com/Buzz2000/Paleta)
+Use cases of each iterations you can find [here.] (https://github.com/Buzz2000/Paleta/blob/master/use%20cases%20iterations.pdf)
+
+## Version Control
+[Source code] (../.)
+
