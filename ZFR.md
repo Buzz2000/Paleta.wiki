@@ -28,5 +28,5 @@ Use cases of each iterations you can find [here.] (https://github.com/Buzz2000/P
 
 ## Prototype
 
-[Current protoype version] (???)
+[Current protoype version] (http://paletapublishing.azurewebsites.net/#/home)
 
