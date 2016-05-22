@@ -5,9 +5,11 @@
 #### Product objective:
 
 Paleta publishing house aims to connect the lovers of reading and writing to a fantastic literature through this website. 
+
 The goal is to present the publishing house books, 
 to present the proccess of producing books in Paleta from the very first step through a perfect literary and grammatical editin and graphic design to the high quality printing, 
 and to give those who the back cover summery is not enough for them to judge a book a tasting of a full chapter from each book of Paleta.
+
 Paleta also offers an easy and simple way to buy from the publishing house books from the website, 
 and a gallery of remarkable jewish paintings. 
 
@@ -34,7 +36,6 @@ The application includes:
 Our product does not requiere installation at all...
 Paleta is a web site therefor all you need is a web browser.
 Once you have a web broser you can type the address: http://paletapublishing.azurewebsites.net/#/home
-
 and get impressed.
 
 #### Login and Registration:
@@ -62,22 +63,22 @@ You do not have to register to Paleta, all possibilities are open!
 
 * Profile - On this page a user can fill in his personal details when s/he registers, and update the details later on.
 
-## Common questions and answers for users:
+### Common questions and answers for users:
 
-1. How to sign up?
+##### 1. How to sign up?
 
 Navigate to the Home page, click on the button "Rgistration", fill in the requiered details, and then click the "OK" button. 
 You are signed up!
 
-2. Is it possible to surf the web site via mobile phones?
+##### 2. Is it possible to surf the web site via mobile phones?
 
 Yes, but we do not have a portable app, so you can access it through your browser like Chrome/Firefox/Explorer, etc.
 
-3. Can i remove an item that I added from my shopping cart?
+##### 3. Can i remove an item that I added from my shopping cart?
 
 Defenetly, you have a "Remove" button on the "Shopping cart page" ther you can maintain your own shopping cart.
 
-4. Does the buy using credit card numbers is safety?
+##### 4. Does the buy using credit card numbers is safety?
 
 Absolutely. As we develope this web application we made sure to have maximum data security.
 
