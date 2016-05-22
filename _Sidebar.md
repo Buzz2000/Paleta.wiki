@@ -2,8 +2,8 @@
 
 * Materials:
     * [Project Inception and Planning](../wiki/Project-Inception-and-Planning)
-    * [SRS-Software Requirements Specification](../wiki/SRS)
-    * [SDS- Software Design Specification](../wiki/sds)
+    * [SRS](../wiki/SRS)
+    * [SDS](../wiki/sds)
 
 * Iteration:
     * [Iteration 0 ZFR](../wiki/ZFR)
