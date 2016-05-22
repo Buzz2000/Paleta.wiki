@@ -1,4 +1,4 @@
-## User Manual 
+# User Manual 
 
 ### About the product - Paleta
 
