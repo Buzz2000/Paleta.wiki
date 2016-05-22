@@ -1,10 +1,16 @@
 * [Home](https://github.com/Buzz2000/Paleta/blob/master/README.md)
-* Software Document:
-    * [Inception](https://github.com/Buzz2000/Paleta/wiki/Project-Inception-and-Planning)
-    * [SRS](https://github.com/Buzz2000/Paleta/wiki/SRS)
-    * [SDS](https://github.com/Buzz2000/Paleta/wiki/sds)
+
+* Materials:
+    * [Project Inception and Planning](../wiki/Project-Inception-and-Planning)
+    * [SRS-Software Requirements Specification](../wiki/SRS)
+    * [SDS- Software Design Specification](../wiki/sds)
+
 * Iteration:
-    * [ZFR](https://github.com/Buzz2000/Paleta/wiki/ZFR)
+    * [Iteration 0 ZFR](../wiki/ZFR)
+    * [Iteration 1 MVP](../wiki/MVP)
+
 * Manuals:
-    * [User Manual](https://github.com/Buzz2000/Paleta/wiki/User-Manual)
-* [Team](https://github.com/Buzz2000/Paleta/wiki/team)
+    * [User Manual](../wiki/User-Manual)
+    * [Developer Manual](../wiki/Developer-manual)
+
+* [Team](../wiki/team)
