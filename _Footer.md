@@ -1,1 +1,1 @@
-[] (../../Logo.jpg)
+[] (https://github.com/Buzz2000/Paleta/blob/master/Logo.jpg)
