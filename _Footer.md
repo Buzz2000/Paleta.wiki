@@ -1,1 +1,1 @@
-**** Paleta 
+                                              ###### Paleta 
