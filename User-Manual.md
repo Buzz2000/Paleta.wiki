@@ -1,14 +1,17 @@
-# User Manual 
+## User Manual 
 
-## About the product - Paleta
+### About the product - Paleta
 
-### Product objective:
+#### Product objective:
 
 Paleta publishing house aims to connect the lovers of reading and writing to a fantastic literature through this website. 
-The goal is to present the publishing house books, to present the proccess of producing books in Paleta from the very first step through a perfect literary and grammatical editin and graphic design to the high quality printing, and to give those who the back cover summery is not enough for them to judge a book a tasting of a full chapter from each book of Paleta.
-Paleta also offers an easy and simple way to buy from the publishing house books from the website, and a gallery of remarkable jewish paintings. 
+The goal is to present the publishing house books, 
+to present the proccess of producing books in Paleta from the very first step through a perfect literary and grammatical editin and graphic design to the high quality printing, 
+and to give those who the back cover summery is not enough for them to judge a book a tasting of a full chapter from each book of Paleta.
+Paleta also offers an easy and simple way to buy from the publishing house books from the website, 
+and a gallery of remarkable jewish paintings. 
 
-### Product description:
+#### Product description:
 
 Paleta is a web application.
 
@@ -24,23 +27,24 @@ The application includes:
 * "Forget Password"
 * View and change profile
 
-## How to use the product
+### How to use the product
 
-### Installation:
+#### Installation:
 
 Our product does not requiere installation at all...
 Paleta is a web site therefor all you need is a web browser.
 Once you have a web broser you can type the address: http://paletapublishing.azurewebsites.net/#/home
+
 and get impressed.
 
-### Login and Registration:
+#### Login and Registration:
 
 The system gives you a possibility to register to the website by reporting some personal details as username, password, personal name, email address ans such.
 To login the system you will requiere to fill in your username and password and you will be connected. 
 
 You do not have to register to Paleta, all possibilities are open!
 
-### Paleta website pages:
+#### Paleta website pages:
 
 * Home page - The first page of the applications. From this page a user can navigate to any other page. On this page will be some technical details on Paleta, and the most recent published books will be advertised, and and this is the page is where a user can choose sign up (register :)) or login if s/he is registered already.
 
@@ -61,23 +65,27 @@ You do not have to register to Paleta, all possibilities are open!
 ## Common questions and answers for users:
 
 1. How to sign up?
+
 Navigate to the Home page, click on the button "Rgistration", fill in the requiered details, and then click the "OK" button. 
 You are signed up!
 
 2. Is it possible to surf the web site via mobile phones?
+
 Yes, but we do not have a portable app, so you can access it through your browser like Chrome/Firefox/Explorer, etc.
 
 3. Can i remove an item that I added from my shopping cart?
+
 Defenetly, you have a "Remove" button on the "Shopping cart page" ther you can maintain your own shopping cart.
 
 4. Does the buy using credit card numbers is safety?
+
 Absolutely. As we develope this web application we made sure to have maximum data security.
 
-### Credibility:
+#### Credibility:
 
 If you try to log in with a user name that does not exist or with not matchig password , the server will return an error indicating the user does not exist or that the password is wrong. If you are not registered you will have to register, if you are a registered user you will have to enter an existing user name, with the right password.
 
-## Technical support and reporting bugs
+#### Technical support and reporting bugs
 
 For further questions, technical suppport or if you experience a problem while visiting our website 
 please contact the [team] (../wiki/team).
