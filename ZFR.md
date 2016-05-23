@@ -27,6 +27,6 @@ This document consist of a skeletal implementation of Paleta's website, user man
 
 [Current protoype version] (http://paletapublishing.azurewebsites.net/#/home)
 
-## Next iteration:
+## Next iteration
 
 ### [Iteration 1 - MVP] (../wiki/MVP)
