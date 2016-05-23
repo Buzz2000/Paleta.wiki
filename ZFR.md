@@ -6,9 +6,9 @@ This document consist of a skeletal implementation of Paleta's website, user man
 ### Milestones
 *  Iteration 0 - ZFR 
 * Iteration 1 - MVP
-* Iteration 2 - To be define.
-* Iteration 3 - To be define.
-* Iteration 4 - To be define.
+* Iteration 2 - RLC
+* Iteration 3 - TCS
+* Iteration 4 - FCSP
 
 ### [Product backlog] (../blob/master/PDFs/Product%20Backlog.pdf)
 
