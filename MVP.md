@@ -8,6 +8,8 @@ Like user interface with basic functionality - register and login the applicatio
 
 Also in this iteration there is a reference to  the main risk in the project by treating it and reporting status at the iteration ending.
 
+Details on our MVP tasks are in the [Product Backlog] (../blob/master/PDFs/Product%20Backlog.pdf)
+
 ## Roles:
 
 Team!!!
