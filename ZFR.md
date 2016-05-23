@@ -10,7 +10,7 @@ This document consist of a skeletal implementation of Paleta's website, user man
 * Iteration 3 - To be define.
 * Iteration 4 - To be define.
 
-### [Product backlog] (../PDFs/Product%20Backlog.pdf)
+### [Product backlog] (../PDFs/Product Backlog.pdf)
 
 ### [Issues board](https://huboard.com/Buzz2000/Paleta)
 
