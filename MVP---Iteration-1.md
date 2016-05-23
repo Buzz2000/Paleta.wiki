@@ -20,7 +20,7 @@ Team!!!
 
 Screenshot of the issues board at the beginning of iteration 1:
 
-![] (../../blob/master/Iteration1_board.PNG)
+![screenshot] (../../blob/master/Iteration1_board.PNG)
 
 Screenshot of the issues board at the end of iteration 1:
 
@@ -38,7 +38,7 @@ Total : 50 points
 
 Use cases of each feature are listed in our [SRS] (../SRS) page.
 
-Class diagram and CRC cards of our data base can be found in our SDS (../sds) page. 
+Class diagram and CRC cards of our data base can be found in our [SDS] (../sds) page. 
 
 #### Tests:
 
@@ -50,6 +50,6 @@ Tests will be held by the team.
 
 ### Next iteration:
 
-##### [Iteration 2 - TBD] (../Itearation2)
+#### [Iteration 2 - TBD] (../Itearation2)
 
  
