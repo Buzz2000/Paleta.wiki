@@ -1,7 +1,7 @@
 * [Home](https://github.com/Buzz2000/Paleta/blob/master/README.md)
 
 * Materials:
-    * [Project Inception and Planning](../wiki/Project-Inception-and-Planning)
+    * [Inception and Planning](../wiki/Project-Inception-and-Planning)
     * [SRS](../wiki/SRS)
     * [SDS](../wiki/sds)
 
