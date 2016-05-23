@@ -29,4 +29,4 @@ This document consist of a skeletal implementation of Paleta's website, user man
 
 ## Next iteration
 
-### [Iteration 1 - MVP] (../MVP)
+### [Iteration 1 - MVP] (../wiki/MVP)
