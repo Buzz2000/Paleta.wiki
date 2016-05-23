@@ -1,6 +1,6 @@
-## Minimum Viable Product
+# Minimum Viable Product
 
-### Iteration 1 Goals:
+## Iteration 1 Goals:
 
 The MVP iteration is about creating parts from the different first layers to demonstrate the primary capability of the product. 
 
@@ -8,7 +8,9 @@ Like user interface with basic functionality - register and login the applicatio
 
 Also in this iteration there is a reference to  the main risk in the project by treating it and reporting status at the iteration ending.
 
-#### Roles:
+### Roles:
+
+***
 
 Team!!!
 
