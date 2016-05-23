@@ -9,7 +9,7 @@ In our product MVP includs first user interface with basic functionality - Home 
 
 Also in this iteration there is a reference to  the main risk in the project by treating it and reporting status at the iteration ending.
 
-Details on our MVP tasks are in the [Product Backlog] (../blob/master/PDFs/Product%20Backlog.pdf)
+Details on our MVP tasks are in the [Product Backlog.] (../blob/master/PDFs/Product%20Backlog.pdf)
 
 ## Roles:
 
@@ -21,11 +21,11 @@ Team!!!
 
 * [Iteration 1 Issues] (https://huboard.com/Buzz2000/Paleta) 
 
-Screenshot of the issues board at the beginning of iteration 1:
+##### Screenshot of the issues board at the beginning of iteration 1:
 
 ![]()
 
-Screenshot of the issues board at the end of iteration 1:
+##### Screenshot of the issues board at the end of iteration 1:
 
 Will be here soon... :)
 
@@ -39,9 +39,9 @@ Total : 14 points
 
 ## Related documentations
 
-Use cases of each feature are listed in our [SRS] (../PDFs/SRS) page.
+Use cases of each feature are listed in our [SRS] (../SRS) page.
 
-Class diagram and CRC cards of our data base can be found in our [SDS] (../PDFs/sds) page. 
+Class diagram and CRC cards of our data base can be found in our [SDS] (../sds) page. 
 
 ## Tests:
 
