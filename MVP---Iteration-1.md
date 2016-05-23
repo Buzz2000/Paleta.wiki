@@ -8,13 +8,11 @@ Like user interface with basic functionality - register and login the applicatio
 
 Also in this iteration there is a reference to  the main risk in the project by treating it and reporting status at the iteration ending.
 
-### Roles:
-
-***
+## Roles:
 
 Team!!!
 
-#### Issues status:
+## Issues status:
 
 * [Issue Board] (../../issues)
 
@@ -22,13 +20,13 @@ Team!!!
 
 Screenshot of the issues board at the beginning of iteration 1:
 
-![screenshot] (../../blob/master/Iteration1_board.PNG)
+![](https://github.com/Buzz2000/Paleta/blob/master/Iteration1_board.PNG)
 
 Screenshot of the issues board at the end of iteration 1:
 
 Will be here soon... :)
 
-Points Summery:
+## Points Summery:
 
 * Create the database - 20 points
 * Registration - 15 points
@@ -36,22 +34,22 @@ Points Summery:
 
 Total : 50 points
 
-#### Related documentations
+## Related documentations
 
 Use cases of each feature are listed in our [SRS] (../SRS) page.
 
 Class diagram and CRC cards of our data base can be found in our [SDS] (../sds) page. 
 
-#### Tests:
+## Tests:
 
 Tests will be held by the team.
 
-### Iteration Summery:
+## Iteration Summery:
 
-##### To sum it up... 
+### To sum it up... 
 
-### Next iteration:
+## Next iteration:
 
-#### [Iteration 2 - TBD] (../Itearation2)
+### [Iteration 2 - TBD] (../Itearation2)
 
  
