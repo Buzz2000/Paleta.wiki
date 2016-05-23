@@ -2,9 +2,10 @@
 
 ## Iteration 1 Goals:
 
-The MVP iteration is about creating parts from the different first layers to demonstrate the primary capability of the product. 
+The MVP iteration is about creating some parts from the different first layers to demonstrate the primary capability of the product, and to give the user the initial inspiration from the product.
 
-Like user interface with basic functionality - register and login the application , data base and such.
+In our product MVP includs first user interface with basic functionality - Home page, navigation between the different website pages, and viewing information about the publishing house and the publishing proccess in Paleta.
+.
 
 Also in this iteration there is a reference to  the main risk in the project by treating it and reporting status at the iteration ending.
 
@@ -22,7 +23,7 @@ Team!!!
 
 Screenshot of the issues board at the beginning of iteration 1:
 
-![](https://github.com/Buzz2000/Paleta/blob/master/Iteration1_board.PNG)
+![]()
 
 Screenshot of the issues board at the end of iteration 1:
 
@@ -30,17 +31,17 @@ Will be here soon... :)
 
 ## Points Summery:
 
-* Create the database - 20 points
-* Registration - 15 points
-* Login/Logout - 15 points
+* Design the Home page - 5 points
+* Information about Paleta - 4 points
+* Create the database - 5 points
 
-Total : 50 points
+Total : 14 points
 
 ## Related documentations
 
-Use cases of each feature are listed in our [SRS] (../SRS) page.
+Use cases of each feature are listed in our [SRS] (../PDFs/SRS) page.
 
-Class diagram and CRC cards of our data base can be found in our [SDS] (../sds) page. 
+Class diagram and CRC cards of our data base can be found in our [SDS] (../PDFs/sds) page. 
 
 ## Tests:
 
@@ -52,6 +53,6 @@ Tests will be held by the team.
 
 ## Next iteration:
 
-### [Iteration 2 - TBD] (../Itearation2)
+### [Iteration 2 - RLC] (../wiki/RLC)
 
  
