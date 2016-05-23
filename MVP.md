@@ -23,7 +23,7 @@ Team!!!
 
 ##### Screenshot of the issues board at the beginning of iteration 1:
 
-![]()
+![](../../blob/master/IMGs_Paleta/Before_MVP.JPG)
 
 ##### Screenshot of the issues board at the end of iteration 1:
 
