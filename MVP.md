@@ -29,11 +29,11 @@ Team!!!
 
 ## Points Summery:
 
-* Design the Home page - 5 points
-* Information about Paleta - 4 points
-* Create the database - 5 points
+* Design the Home page - 5 points.
+* Information about Paleta - 4 points.
+* Create the database - 5 points.
 
-Total : 14 points
+##### Total : 14 points.
 
 ## Related documentations
 
