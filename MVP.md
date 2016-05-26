@@ -48,8 +48,17 @@ Class diagram and CRC cards of our data base can be found in our [SDS] (../sds) 
 Tests will be held by the team.
 
 ## Iteration Summery:
+* As a summary, In this iteration we focused on creating the main screen for the client- building a home page and pages with information about all Paleta's publishing services.
+* In this first iteration we have invested a lot of time learning how to work correctly with the code and use Botstrap libraries. 
 
-### To sum it up... 
+#Project progress:
+Until now we have finished 9 points out of 58 points set at the beginning of the project.
+We hope that the project will continue to progress correct rhythm to be ready for the final deadline.
+
+#Future improvements:
+* Succeed shared all team members in the project and divide the work properly between them.
+* We just started working with Git, and we still do not know clearly how to work with the various commands it contains, 
+we will have to invest time learning the way of working with Git properly.
 
 ## Next iteration:
 
