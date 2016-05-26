@@ -6,9 +6,6 @@ The MVP iteration is about creating some parts from the different first layers t
 
 In our product MVP includs first user interface with basic functionality - Home page, navigation between the different website pages, and viewing information about the publishing house and the publishing proccess in Paleta.
 .
-
-Also in this iteration there is a reference to  the main risk in the project by treating it and reporting status at the iteration ending.
-
 Details on our MVP tasks are in the [Product Backlog.] (../blob/master/PDFs/Product%20Backlog.pdf)
 
 ## Roles:
