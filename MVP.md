@@ -17,7 +17,7 @@ Team!!!
 
 ## Issues status:
 
-* [Issue Board] (../../issues)
+* [Issue Board] (https://huboard.com/Buzz2000/Paleta#/)
 
 * [Iteration 1 Issues] (https://huboard.com/Buzz2000/Paleta) 
 
