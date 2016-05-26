@@ -23,11 +23,11 @@ Team!!!
 
 ##### Screenshot of the issues board at the beginning of iteration 1:
 
-![](../../blob/master/IMGs_Paleta/Before_MVP.JPG)
+![](https://github.com/Buzz2000/Paleta/blob/master/IMGs_Paleta/Before_MVP.JPG)
 
 ##### Screenshot of the issues board at the end of iteration 1:
 
-![](../../blob/master/IMGs_Paleta/Iteration1-Done.JPG)
+![](https://github.com/Buzz2000/Paleta/blob/master/IMGs_Paleta/Iteration1-Done.JPG)
 
 ## Points Summery:
 
