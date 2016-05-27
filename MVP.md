@@ -49,6 +49,8 @@ Tests will be held by the team.
 * As a summary, In this iteration we focused on creating the main screen for the client- building a home page and pages with information about all Paleta's publishing services.
 * In this first iteration we have invested a lot of time learning how to work correctly with the code and use Botstrap libraries. 
 
+##### See [Paleta website] (http://paletapublishing.azurewebsites.net/#/home) after the MVP iteration.
+
 ###Project progress:
 Until now we have finished 9 points out of 58 points set at the beginning of the project.
 We hope that the project will continue to progress correct rhythm to be ready for the final deadline.
