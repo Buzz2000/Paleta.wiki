@@ -1,13 +1,16 @@
-# Registration, Login/Logout, Catalogues view
+# Reading Tasting, Catalogs view
 
-## Iteration 2 Goals:
+## Iteration 3 Goals:
 
-The RLC iteration is about enter more deeply into the code of the application, together with another part of the interface.
+The RC iteration is about adding more options for the benefit of the user, 
+and continue work on another part of the interface.
 
-In our product RLC includes at first the functionality of registration to the website, and login/logout from the system.
-Those functions include continue setting up the database, add collections and methods data retrieval and update as needed.
 
-The second part of this iteration is the catalogues view. We will create the catalogues pages, that also include extension of another collection to the data base and new methods of the data retrieval.
+In our product RC includes at first the option of Reading Tasting .
+the user may read a chapter in some chosen books.
+Those part includes using the database, add collections and methods data retrieval .
+
+The second part of this iteration is the catalogues view. We will create the catalogs pages, that also include extension of another collection to the data base and new methods of the data retrieval.
 
 Details on our tasks are in the [Product Backlog.] (../blob/master/PDFs/Product%20Backlog.pdf)
 
@@ -19,22 +22,23 @@ Issues status:
 
 [Issue Board] (https://huboard.com/Buzz2000/Paleta#/)
 
-[Iteration 2 Issues] (../issues)
+[Iteration 3 Issues] (../issues)
 
-Screenshot of the issues board at the beginning of iteration 2:
+Screenshot of the issues board at the beginning of iteration 3:
 ![](https://github.com/Buzz2000/Paleta/blob/master/IMGs_Paleta/Iteration2-start.JPG)
 
-Screenshot of the issues board at the end of iteration 2:
+Screenshot of the issues board at the middle of iteration 3:
+
+Screenshot of the issues board at the end of iteration 3:
 ![]()
 
 ## Points Summery:
 
-* Registration - 4 points.
-* Sign in/out funcionality - 4 points.
-* View catalogues of books and paintings - 3 points.
+* Tasting reading - 4 points.
+* View catalogs of books and paintings - 3 points.
 * Continue setting up the database - 5 points.
 
-##### Total: 16 points.
+##### Total: 12 points.
 
 ## Related documentations
 
@@ -52,4 +56,4 @@ As soon as we will finish it...
 
 ## Next iteration:
 
-### [Iteration 2 - RLC] (../wiki/TCS) 
+### [Iteration 4 - CM] (../wiki/CM) 
