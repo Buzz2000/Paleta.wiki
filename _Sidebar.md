@@ -7,6 +7,8 @@
     * [Iteration 0- ZFR](../wiki/ZFR)
     * [Iteration 1- MVP](../wiki/MVP)
     * [Iteration 2- RLC](../wiki/RLC)
+    * [Iteration 3- WC](../wiki/RLC)
+    * [Iteration 4- RS](../wiki/RLC)
 * Manuals:
     * [User Manual](../wiki/User-Manual)
     * [Developer Manual](../wiki/Developer-manual)
