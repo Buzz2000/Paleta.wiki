@@ -7,7 +7,7 @@ The MVP iteration is about creating some parts from the different first layers t
 In our product MVP includs first user interface with basic functionality - Home page, navigation between the different website pages, and viewing information about the publishing house and the publishing proccess in Paleta.
 .
 
-Details on our MVP tasks are in the [Product Backlog.] (../blob/master/PDFs/Product%20Backlog.pdf)
+Details on our MVP tasks are in the [Product Backlog.] (../blob/master/PDFs/Product%20fixedBacklog.pdf)
 
 ## Roles:
 
@@ -37,9 +37,9 @@ Team!!!
 
 ## Related documentations
 
-Use cases of each feature are listed in our [SRS] (../SRS) page.
+Use cases of each feature are listed in our [SRS] (../wiki/SRS) page.
 
-Class diagram and CRC cards of our data base can be found in our [SDS] (../sds) page. 
+Class diagram and CRC cards of our data base can be found in our [SDS] (../wiki/sds) page. 
 
 ## Tests:
 
@@ -62,6 +62,6 @@ we will have to invest time learning the way of working with Git properly.
 
 ## Next iteration:
 
-### [Iteration 2 - RLC] (../wiki/RLC)
+### [Iteration 2 - RSS] (../wiki/RSS)
 
  
