@@ -3,7 +3,6 @@
 ## Team Members
 <a href="https://github.com/tamimamo">
 <img src="https://avatars2.githubusercontent.com/u/17456451?v=3&s=400" alt="Tamar Mamo" width="100" height="100">
-<p Tamar Mamo>
 <a href="https://github.com/shirlleycohen">
 <img src="https://avatars3.githubusercontent.com/u/17456971?v=3&s=400" alt="Shirlley Cohen" width="100" height="100">
 <a href="https://github.com/Buzz2000">
@@ -14,6 +13,7 @@
 <img src="https://avatars3.githubusercontent.com/u/17428816?v=3&s=400" alt="Esther Fisher" width="100" height="100">
 <a href="https://github.com/LeaBloy">
 <img src="https://avatars1.githubusercontent.com/u/17829846?v=3&s=400" alt="Lea Bloy" width="100" height="100">
+<a> Lea Bloy</a>
 
 ## Team Diversity
 We are 6 girls, although our age range is 23 =)
