@@ -25,12 +25,14 @@ Issues status:
 [Iteration 3 Issues] (../issues)
 
 Screenshot of the issues board at the beginning of iteration 3:
-![](https://github.com/Buzz2000/Paleta/blob/master/IMGs_Paleta/Iteration2-start.JPG)
+![](https://github.com/Buzz2000/Paleta/blob/master/IMGs_Paleta/Iteration3 start.png)
 
 Screenshot of the issues board at the middle of iteration 3:
+![](https://github.com/Buzz2000/Paleta/blob/master/IMGs_Paleta/Iteration3 middle.png)
 
 Screenshot of the issues board at the end of iteration 3:
-![]()
+![](https://github.com/Buzz2000/Paleta/blob/master/IMGs_Paleta/Iteration3 end.png)
+
 
 ## Points Summery:
 
