@@ -11,8 +11,7 @@
 <img src="https://avatars3.githubusercontent.com/u/17599352?v=3&s=140" alt="Miryam Amsellem" width="100" height="100">
 <a href="https://github.com/esterfi">
 <img src="https://avatars3.githubusercontent.com/u/17428816?v=3&s=400" alt="Esther Fisher" width="100" height="100">
-<a href="https://github.com/LeaBloy">
-<a> Lea Bloy</a>
+<a href="https://github.com/LeaBloy">Lea Bloy</a>
 <img src="https://avatars1.githubusercontent.com/u/17829846?v=3&s=400" alt="Lea Bloy" width="100" height="100">
 
 
