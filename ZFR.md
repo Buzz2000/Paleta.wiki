@@ -10,8 +10,7 @@ This document consist of a skeletal implementation of Paleta's website, user man
 * Iteration 3 - TCS
 * Iteration 4 - FCSP
 
-### [Product backlog] (../blob/master/PDFs/Product%20Backlog.pdf)
-### [Product fixed backlog] (../blob/master/PDFs/Product%20Backlog-fixed.pdf)
+### [Product backlog] (../blob/master/PDFs/Product%20Backlog-fixed.pdf)
 
 ### [Issues board](https://huboard.com/Buzz2000/Paleta)
 
