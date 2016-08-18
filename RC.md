@@ -12,7 +12,7 @@ Those part includes using the database, add collections and methods data retriev
 
 The second part of this iteration is the catalogues view. We will create the catalogs pages, that also include extension of another collection to the data base and new methods of the data retrieval.
 
-Details on our tasks are in the [Product Backlog.] (../blob/master/PDFs/Product%20Backlog.pdf)
+Details on our tasks are in the [Product Backlog.] (../blob/master/PDFs/Product%20Backlog-fixed.pdf)
 
 ## Roles:
 
@@ -44,9 +44,9 @@ Screenshot of the issues board at the end of iteration 3:
 
 ## Related documentations
 
-Use cases of each feature are listed in our [SRS] (../SRS) page.
+Use cases of each feature are listed in our [SRS] (../wiki/SRS) page.
 
-Class diagram and CRC cards of our data base can be found in our [SDS] (../sds) page. 
+Class diagram and CRC cards of our data base can be found in our [SDS] (../wiki/sds) page. 
 
 ## Tests:
 
