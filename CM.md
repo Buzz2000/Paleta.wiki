@@ -11,7 +11,7 @@ the user may chose wich books he wants to read and buy.
 the user can also control the amount of each product.
 this part includes using the database, add collections and methods data retrieval .
 
-Details on our tasks are in the [Product Backlog.] (../blob/master/PDFs/Product%20Backlog.pdf)
+Details on our tasks are in the [Product Backlog.] (../blob/master/PDFs/Product%20Backlog-fixed.pdf)
 
 ## Roles:
 
@@ -42,9 +42,9 @@ Screenshot of the issues board at the end of iteration 3:
 
 ## Related documentations
 
-Use cases of each feature are listed in our [SRS] (../SRS) page.
+Use cases of each feature are listed in our [SRS] (../wiki/SRS) page.
 
-Class diagram and CRC cards of our data base can be found in our [SDS] (../sds) page. 
+Class diagram and CRC cards of our data base can be found in our [SDS] (../wiki/sds) page. 
 
 ## Tests:
 
