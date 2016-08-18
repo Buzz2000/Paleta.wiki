@@ -3,6 +3,7 @@
 ## Team Members
 <a href="https://github.com/tamimamo">
 <img src="https://avatars2.githubusercontent.com/u/17456451?v=3&s=400" alt="Tamar Mamo" width="100" height="100">
+<p Tamar Mamo>
 <a href="https://github.com/shirlleycohen">
 <img src="https://avatars3.githubusercontent.com/u/17456971?v=3&s=400" alt="Shirlley Cohen" width="100" height="100">
 <a href="https://github.com/Buzz2000">
