@@ -1,6 +1,6 @@
-The SRS review summary should contain the following
+ 
 ### Paleta
-
+# SRS review summary
       * Problems that came up with the SRS itself:
         1.missing writer use case.
         2.naming the actors correctly.
