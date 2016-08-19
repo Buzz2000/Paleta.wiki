@@ -35,12 +35,12 @@ We discuss development at our [gitter channel](https://gitter.im/Buzz2000/Paleta
 
 ## Contact us for any issue
 
-Tamar Mamo            tamimamo@gmail.com
-Miriyam Amselem       miryam993@gmail.com
-Ester Fisher          esterfisher10@gmail.com
-Lea Bloy              leahpollack1@gmail.com
-Shirlley Cohen        shirlley1993@gmail.com
-Batzion Nissenboim    bazibox@gmail.com
+1. Tamar Mamo            tamimamo@gmail.com
+2. Miriyam Amselem       miryam993@gmail.com
+3. Ester Fisher          esterfisher10@gmail.com
+4. Lea Bloy              leahpollack1@gmail.com
+5. Shirlley Cohen        shirlley1993@gmail.com
+6. Batzion Nissenboim    bazibox@gmail.com
 
 
 
