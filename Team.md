@@ -33,6 +33,15 @@ Paleta publisher Ltd.
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/Buzz2000/Paleta/PaletaGroup)
 
+## Contact us for any issue
+
+Tamar Mamo            tamimamo@gmail.com
+Miriyam Amselem       miryam993@gmail.com
+Ester Fisher          esterfisher10@gmail.com
+Lea Bloy              leahpollack1@gmail.com
+Shirlley Cohen        shirlley1993@gmail.com
+Batzion Nissenboim    bazibox@gmail.com
+
 
 
 
