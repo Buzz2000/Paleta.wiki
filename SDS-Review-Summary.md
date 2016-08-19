@@ -1,8 +1,8 @@
  
 ## Paleta
-### SRS review summary
+### SDS review summary
 
-* Problems that came up with the SRS itself:...
+* Problems that came up with the SDS itself:...
  
 ### We didnt have any problems with the SDS =)
 
