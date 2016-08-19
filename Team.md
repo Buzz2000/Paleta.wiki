@@ -33,7 +33,7 @@ Paleta publisher Ltd.
 ## Team Communication
 We discuss development at our [gitter channel](https://gitter.im/Buzz2000/Paleta/PaletaGroup)
 
-## Contact us for any issue
+## Contact us for any issue =)
 
 1. Tamar Mamo            tamimamo@gmail.com
 2. Miriyam Amselem       miryam993@gmail.com
