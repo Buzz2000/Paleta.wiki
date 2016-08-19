@@ -1,18 +1,11 @@
-The SRS review summary should contain the following:
-* Project name.
-* Problems that came up with the SRS itself
-
+The SRS review summary should contain the following
 ### Paleta
 
-| # | Issue |
-|---|-------|
-| 1 | SRS doc  |
-| 2 |          |
+      * Problems that came up with the SRS itself:
+        1.missing writer use case.
+        2.naming the actors correctly.
+        3.a adding hardware demands.
 
-Tasks following the SRS review
-(alternatively you can open issues at github and label them with SRS, we will soon learn about that)
+        ## we fix all that problems =)
 
-| # | Task | Assigned to | Status |
-|---|------|-------------|--------|
-| 1 |      |             |        |
-| 2 |      |             |        |
+
